@@ -1,0 +1,7 @@
+telethon
+Pillow
+img2pdf
+PyMuPDF
+python-dotenv
+pikepdf
+cryptg
